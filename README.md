@@ -53,6 +53,7 @@ Options:
 
 <details>
 <summary>Notepad.exe --all</summary>
+
 ```text
 > pe-parser-x64.exe Notepad.exe --all
 
